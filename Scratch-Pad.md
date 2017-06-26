@@ -1,15 +1,16 @@
 ## DRAFT ONLY 
 
+# Digital Identity Working Session
 
-MIT Media Lab
+**MIT Media Lab**
 20 Ames Street, Cambridge MA 02139
 July 24, 2017 
 
 ### Program Agenda
 09:00 - 10:00	MIT Welcome and Coffee    
-10:00 - 12:00 	Digital Identity Unconference Sessions    
+10:00 - 12:00 	Digital Identity Working Sessions    
 12:00 - 13:30	Invited Roundtable Discussion: Contactless Biometric Authentication   
-12:00 - 16:00	Digital Identity Unconference sessions   
+12:00 - 16:00	Digital Identity Working sessions   
 16:00 - 17:00	AEP OCRB Hotwash (Conference Room)   
  
 ## Draft Agenda Notes:
