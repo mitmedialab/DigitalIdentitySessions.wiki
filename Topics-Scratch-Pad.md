@@ -6,6 +6,6 @@
 
 ### Native American Identification Cards: Next-Gen Digital Sovereign Credentials
 
-### Modern Papers & Effects: Personal Identity Digital Assets and Private Property 
+### Papers & Effects Upgrade: Personal Identity Digital Assets & Private Property 
 
 ### Trust Networks: Voluntary Community Formation, Rules & Governance
