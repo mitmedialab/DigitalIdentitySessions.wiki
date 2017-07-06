@@ -1,4 +1,4 @@
-**Refactoring Tribal Identification Cards as Digital Sovereign Identity Credentials and Services**
+**Refactoring Tribal Identification Cards from Plastic Objects to Digital Sovereign Identity Credentials and Services**
 
 ## Relevant Links:
 
