@@ -9,9 +9,9 @@ July 24, 2017
 ### Program Agenda
 09:00 - 10:00	MIT Welcome and Coffee    
 10:00 - 12:00 	Digital Identity Working Sessions    
-12:00 - 13:30	LUNCH   
-12:00 - 16:00	Digital Identity Working sessions   
-16:00 - 17:00	AEP OCRB Hotwash (Conference Room)   
+12:00 - 1:30	LUNCH   
+1:30  - 4:00	Digital Identity Working sessions   
+4:00  - 5:00	AEP OCRB Hotwash (Conference Room)   
  
 ## Draft Agenda Notes:
  
