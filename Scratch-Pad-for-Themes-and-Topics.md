@@ -8,4 +8,6 @@
 
 ### Papers & Effects Upgrade: Personal Identity Digital Assets & Private Property 
 
+### Black Mirror Screening & Discussion on Open Public Digital Reputation
+
 ### Trust Networks: Voluntary Community Formation, Rules & Governance
