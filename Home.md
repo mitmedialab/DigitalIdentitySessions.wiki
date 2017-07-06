@@ -1,4 +1,4 @@
-Welcome to the DigitalIdentitySessions wiki!
+Welcome to the Digital Identity Sessions wiki!
 
 
 Scratch Pad for [Program and Agenda](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Scratch-Pad-for-Program-and-Agenda)
