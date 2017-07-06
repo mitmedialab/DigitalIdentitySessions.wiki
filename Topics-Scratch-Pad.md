@@ -8,4 +8,4 @@
 
 ### Modern Papers & Effects: Personal Identity Digital Assets and Private Property 
 
-### Trust Networks: Voluntary Community Formation and Rules-Based Governance
+### Trust Networks: Voluntary Community Formation, Rules & Governance
