@@ -10,3 +10,6 @@ Topic Page for [Managing Individual Public Digital Reputation](https://github.co
 Topic Page for [Native American Digital Identity](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Native-American-Digital-Identity)
 
 Topic Page for [Papers and Effects 2017 Upgrade](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Papers-and-Effects-2017-Upgrade)
+
+
+Topic Page for [Governance of Individual Digital Sovereign Identity Systems](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Governance-of-Individual-Digital-Sovereign-Identity-Systems)
