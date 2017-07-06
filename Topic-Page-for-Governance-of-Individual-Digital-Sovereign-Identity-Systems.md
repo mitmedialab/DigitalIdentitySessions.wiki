@@ -1,1 +1,1 @@
-Page stub for session on: "Governance of Individual Digital Sovereign Identity Systems"
+Page stub for FutureCulture session, tentatively on: "Governance of Individual Digital Sovereign Identity Systems"
