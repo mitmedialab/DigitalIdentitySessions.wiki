@@ -1,5 +1,9 @@
 **Refactoring Tribal Identification Cards from Plastic Objects to Digital Sovereign Identity Credentials and Services**
 
+Can blockchain-backed individual digital identity technology be adapted for use as a next-generation digital Native Americans identity credential? 
+
+To anchor discussion, this session will start with a brief demo of law.MIT.edu CoreID blockchain identity code customized to conform with key treaty and other legal requirements necessary for recognition of tribal identity credentials outside of Indian Country. The session will explore potential methods of tailoring design and deployment of future digital identity services to support and reflect Native American economic priorities, legal sovereignty and cultural heritage.  
+
 ## Relevant Links:
 
 
@@ -29,3 +33,45 @@
 
 * TribalIDstateNews.pdf - 
 [http://www.sdtribalrelations.com/TribalID/tribalIDstateNews.pdf](http://www.sdtribalrelations.com/TribalID/tribalIDstateNews.pdf)
+
+## Prototype MIT Open Source Code 
+
+* Note: The below example prototype projects are not yet customized for the Native American context.
+  -  https://github.com/mitmedialab/trustcoreid
+  -  https://github.com/alexfigtree/CoreID
+
+* CoreID Research Project overviews: 
+  -  https://law.mit.edu/blog/core-identity-blockchain-project
+  -  http://coreid.me
+
+## Architectural Sketch/Outline
+
+* System
+  - Inter-Tribal Sovereign Trust Network  
+  - Intra-Tribal Seed Registry and Repository Services 
+  - Individual Identity Credentials and Personal Data
+
+* Rules  
+  - Governance, Management and Control
+  - Roles, Relationships, Rights and Responsibilities
+  - Public, Protected, Personal and Private Property
+
+* Operations
+  - Data Analytics and Process Automation
+  - Maintenance, Repairs and Upgrades
+  - Monitoring, Logging, Reporting and Audit 
+
+* Technology
+  - Components, Services and Processes 
+  - Interfaces and Integration
+  - Standards and Specifications
+
+* Regalia
+  - User Interface and User Experience
+  - Certifications Marks and Branding
+  - Customization and Personalization
+
+## Potential code names for demo approach
+  - "Blockchain Identity Technology Credential and Registry Domain" (BITCARD)
+  - "Native American Tribal Identity Verifiable Evidence" (NATIVE) 
+  - "Native American Tribal Identity Online Network" (NATION) 
