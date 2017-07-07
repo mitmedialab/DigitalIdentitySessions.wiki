@@ -72,6 +72,7 @@ To anchor discussion, this session will start with a brief demo of law.MIT.edu C
   - Customization and Personalization
 
 ## Potential code names for demo approach
-  - "Blockchain Identity Technology Credential and Registry Domain" (BITCARD)
-  - "Native American Tribal Identity Verifiable Evidence" (NATIVE) 
-  - "Native American Tribal Identity Online Network" (NATION) 
+
+* **BITCARD** - "Blockchain Identity Technology Credential and Registry Domain" 
+* **NATIVE** - "Native American Tribal Identity Verifiable Evidence"
+* **NATION** - "Native American Tribal Identity Online Network"
