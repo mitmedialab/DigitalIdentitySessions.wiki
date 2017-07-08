@@ -34,6 +34,8 @@ To anchor discussion, this session will start with a brief demo of law.MIT.edu C
 * TribalIDstateNews.pdf - 
 [http://www.sdtribalrelations.com/TribalID/tribalIDstateNews.pdf](http://www.sdtribalrelations.com/TribalID/tribalIDstateNews.pdf)
 
+* The meaning of decentralization [https://medium.com/@VitalikButerin/the-meaning-of-decentralization-a0c92b76a274](https://medium.com/@VitalikButerin/the-meaning-of-decentralization-a0c92b76a274)
+
 ## Prototype MIT Open Source Code 
 
 * Note: The below example prototype projects are not yet customized for the Native American context.
