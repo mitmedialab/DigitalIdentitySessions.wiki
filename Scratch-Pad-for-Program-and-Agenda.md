@@ -7,28 +7,16 @@
 July 24, 2017 
 
 ### Program Agenda
-09:00 - 10:00	MIT Welcome and Coffee    
-10:00 - 12:00 	Digital Identity Working Sessions    
-12:00 - 1:30	LUNCH   
-1:30  - 4:00	Digital Identity Working sessions   
-4:00  - 5:00	AEP OCRB Hotwash (Conference Room)   
+8:30  - 9:00    COFFEE SNACKS & MINGLE
+9:00  - 10:00   Welcomes and MIT Identity Research Talk
+10:00 - 10:30 	Session Previews with Q&A
+10:30 - 12:00 	Digital Identity Small Group Working Sessions 
+12:00 - 1:30	ReportOuts and Discussion and LUNCH  
+1:30  - 3:30	Digital Identity Working sessions  
+3:30  - 5:00    ReportOuts and Discussion 
+5:00  - 5:30    COFFEE SNACKS & MINGLE
+
  
 ## Draft Agenda Notes:
- 
-TBD: Hour Slot for AEP - OCRB Private Discussion with Professor Sandy Pentland    
-Format for Digital Identity Unconference Sessions:   
-Opening   
-Lightning Talks followed by Small Group Breakout Sessions    
-Report Outs from Small Group Sessions   
 
-Wrap
- 
-Pre-Event Activities:
- 
-In-Person Event: District Hall Pizza thing and invite people into these topics one or more leading up to the event not long after July 4th.   
- 
-Hangout Event: Bob Schukai (TR Digital Identity) and Dazza Greenwood previewing the event and brainstorming and/or eliciting good topics, technology, tools and rules etc to include in outreach or scope.   
-
-
-## Who Should Attend:
 
