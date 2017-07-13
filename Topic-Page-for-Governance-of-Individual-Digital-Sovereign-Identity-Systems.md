@@ -1,1 +1,3 @@
-Page stub for FutureCulture session, tentatively on: "Governance of Individual Digital Sovereign Identity Systems"
+Future Culture: Ashley Taylor, Louisa Durkin, Aleandro Carisch
+
+> Sovereign Digital Identity as a way forward for blockchains for circular economies. Is there a way around a monetized identity portal to maintain decentralization throughout blockchain systems? If so what does it look like? How could it be used to create reputation systems that incentivise practices that decrease waste and pollution?
