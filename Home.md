@@ -7,6 +7,7 @@ Welcome to the Digital Identity Sessions wiki!
 
 ## Proposed and Potential Working Session Topics 
 
+* Topic Page for [Biometric Contactless Authentication](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Biometric-Contactless-Authentication)
 * Topic Page for [Managing Individual Public Digital Reputation](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Managing-Individual-Public-Digital-Reputation)
 
 * Topic Page for [Native American Digital Identity](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Native-American-Digital-Identity)
