@@ -3,8 +3,6 @@ Welcome to the Digital Identity Sessions wiki!
 
 Scratch Pad for [Program and Agenda](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Scratch-Pad-for-Program-and-Agenda)
 
-Scratch Pad for [Themes and Topics](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Scratch-Pad-for-Themes-and-Topics)
-
 Topic Page for [Managing Individual Public Digital Reputation](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Managing-Individual-Public-Digital-Reputation)
 
 Topic Page for [Native American Digital Identity](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Native-American-Digital-Identity)
