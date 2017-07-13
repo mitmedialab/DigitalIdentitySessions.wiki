@@ -1,24 +1,23 @@
-## DRAFT ONLY 
-
-# Digital Identity Working Session
+# DRAFT PROGRAM
+#### Digital Identity Working Session
 
 **MIT Media Lab**
 20 Ames Street, Cambridge MA 02139
 July 24, 2017 
 
-### Program Agenda
+# DRAFT AGENDA
 
-### 8:30  - 9:00    COFFEE and MINGLE     
+## 8:30  - 9:00    COFFEE and MINGLE     
 
-### 9:00  - 9:30   Welcomes and Overview and KICK-OFF  
+## 9:00  - 9:30   Welcomes and Overview and KICK-OFF  
    
 * Sandy Pentland & Dazza Greenwood 
 
-### 9:30 - 10:00  MIT Digital Identity Technology Research & Vision
+## 9:30 - 10:00  MIT Digital Identity Technology Research & Vision
 
 * Christian Smith
 
-### 10:00 - 10:30   Session Previews with Q&A   
+## 10:00 - 10:30   Session Previews with Q&A   
 
 * Working Sessions leads provide lightning summaries and field any questions
 * Participants select topics and breakout for small group working sessions
@@ -26,14 +25,34 @@ July 24, 2017
 
 > Note: The unconference format means that the final content/scope of Working Sessions is expected and intended to continue evolving based on feedback and interest up to the time of the session lightning summary 
 
-### 10:30 - 12:00   Digital Identity Small Group Working Sessions     
+## 10:30 - 12:00   Digital Identity Small Group Working Sessions 
 
-### 12:00 - 1:30    Report-Outs and Discussion and LUNCH   
+* Room A:Topic TBA
+* Room B Topic TBA
+* Room C Topic TBA
 
-### 1:30  - 3:00    Digital Identity Working sessions    
+## 12:00 - 2:00    Report-Outs and Discussions and LUNCH  
 
-### 3:30  - 5:00    Report-Outs and Discussion and WRAPUP     
+The lunch period is intended for informal conversation and will provide opportunities to participate in facilitated roundtable discussions on curated special topics.
 
-### 5:00  - 5:30    COFFEE & MINGLE  
+### 1:00 - 2:00 Roundtable Discussion: Sovereign Digital Identity Governance and Incentives
+* Room A
+* Future Culture: Ashley Taylor, Louisa Durkin and Aleandro Carisch will convene this roundtable discussion and facilitate conversation among all participants
 
+> Sovereign Digital Identity as a way forward for blockchains for circular economies. Is there a way around a monetized identity portal to maintain decentralization throughout blockchain systems? If so what does it look like? How could it be used to create reputation systems that incentivise practices that decrease waste and pollution?
+
+### 1:00 - 2:00 Roundtable Discussion: Contactless Biometrics Issues & Opportunities
+* Room B
+* Brian Ulicny and Dazza Greenwood will convene this roundtable discussion and facilitate fact finding and issues spotting with a panel of invited public sector and other invited practitioners, technologists and thought leaders
+
+> Biometrics, particularly contactless biometrics, pose particular issues in facilitating digital identities.  What issues and opportunities do public and/or private databases based on biometric identifiers pose?
+
+## 2:00  - 3:30    Digital Identity Working Sessions    
+* Room A  Topic TBA
+* Room B  Topic TBA
+* Room C  Topic TBA
+
+## 3:30  - 5:00    Report-Outs and Discussion and WRAPUP     
+
+## 5:00  - 5:30    COFFEE & MINGLE  
  
