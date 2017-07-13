@@ -35,7 +35,7 @@ July 24, 2017
 
 The lunch period is intended for informal conversation and will provide opportunities to participate in facilitated roundtable discussions on curated special topics.
 
-### 1:00 - 2:00 Roundtable Discussion: Sovereign Digital Identity Governance and Incentives
+### 1:00 - 2:00 Roundtable Discussion: [Sovereign Digital Identity Governance and Incentives](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Governance-of-Individual-Digital-Sovereign-Identity-Systems)
 * Room A
 * Future Culture: Ashley Taylor, Louisa Durkin and Aleandro Carisch will convene this roundtable discussion and facilitate conversation among all participants
 
