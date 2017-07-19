@@ -6,11 +6,11 @@ This topic will be addressed both in one of the Small Group Working Session and 
 
 * [JetBlue, Delta will test biometric boarding passes​](https://www.usatoday.com/story/travel/flights/todayinthesky/2017/06/02/jetblue-delta-test-biometric-boarding-passes/102417516)
 
-Recent Trends in Biometric Litigation: [Risk of Costly Class Action Lawsuits for Non Compliance with Biometric Privacy Laws - Bernstein Shur Law Firm](http://www.bernsteinshur.com/what/publications/recent-trends-biometric-litigation-risk-costly-class-action-lawsuits-non-compliance-biometric-privacy-laws)
+* Recent Trends in Biometric Litigation: [Risk of Costly Class Action Lawsuits for Non Compliance with Biometric Privacy Laws - Bernstein Shur Law Firm](http://www.bernsteinshur.com/what/publications/recent-trends-biometric-litigation-risk-costly-class-action-lawsuits-non-compliance-biometric-privacy-laws)
 
-New Paper: [Biometric Privacy Laws – How a Little-Known Illinois Law Made Facebook Illegal – Program on Economics & Privacy](https://pep.gmu.edu/2017/06/21/new-paper-biometric-privacy-laws-how-a-little-known-illinois-law-made-facebook-illegal)
+* New Paper: [Biometric Privacy Laws – How a Little-Known Illinois Law Made Facebook Illegal – Program on Economics & Privacy](https://pep.gmu.edu/2017/06/21/new-paper-biometric-privacy-laws-how-a-little-known-illinois-law-made-facebook-illegal)
 
-[lawsuit | BiometricUpdate](http://www.biometricupdate.com/tag/lawsuit)
+* [lawsuit | BiometricUpdate](http://www.biometricupdate.com/tag/lawsuit)
 
 * [Washington becomes the third state with a biometric privacy law: five key differences | Insights | DLA Piper Global Law Firm](https://www.dlapiper.com/en/us/insights/publications/2017/06/washington-third-state-with-biometric-privacy-law/)
 
