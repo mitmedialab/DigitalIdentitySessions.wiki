@@ -7,6 +7,8 @@ July 24, 2017
 
 # DRAFT AGENDA
 
+**Note:** Based on the self-organizing unconference meeting format, final session descriptions, times and locations will be determined on the morning of July 24th based upon the match of participant interests and available offerings.   
+
 ## 8:30  - 9:00    COFFEE and MINGLE     
 
 ## 9:00  - 9:30   Welcomes and Overview and KICK-OFF  
@@ -17,10 +19,11 @@ July 24, 2017
 
 * Christian Smith
 
-## 10:00 - 10:30   Session Previews with Q&A   
+## 10:00 - 10:30   Session Previews/Q&A
 
 * Working Sessions leads provide lightning summaries and field any questions
 * Participants select topics and breakout for small group working sessions
+* The time slots and room locations of each session will be decided based on participant interest
 * Current proposed and potential Working Sessions: [https://github.com/mitmedialab/DigitalIdentitySessions/wiki](https://github.com/mitmedialab/DigitalIdentitySessions/wiki)
 
 > Note: The unconference format means that the final content/scope of Working Sessions is expected and intended to continue evolving based on feedback and interest up to the time of the session lightning summary 
