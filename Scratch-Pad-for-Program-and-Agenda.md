@@ -44,7 +44,7 @@ The lunch period is intended for informal conversation and will provide opportun
 
 > Sovereign Digital Identity as a way forward for blockchains for circular economies. Is there a way around a monetized identity portal to maintain decentralization throughout blockchain systems? If so what does it look like? How could it be used to create reputation systems that incentivise practices that decrease waste and pollution?
 
-### 1:00 - 2:00 Roundtable Discussion: Contactless Biometrics Issues & Opportunities
+### 1:00 - 2:00 Roundtable Discussion: [Contactless Biometrics Issues & Opportunities](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Biometric-Contactless-Authentication)
 * Room B
 * Brian Ulicny and Dazza Greenwood will convene this roundtable discussion and facilitate fact finding and issues spotting with a panel of invited public sector and other invited practitioners, technologists and thought leaders
 
