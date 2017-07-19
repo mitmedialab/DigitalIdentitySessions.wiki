@@ -45,7 +45,7 @@ The lunch period is intended for informal conversation and will provide opportun
 * Room B
 * Brian Ulicny and Dazza Greenwood will convene this roundtable discussion and facilitate fact finding and issues spotting with a panel of invited public sector and other invited practitioners, technologists and thought leaders
 
-> Biometrics, particularly contactless biometrics, pose particular issues in facilitating digital identities.  What issues and opportunities do public and/or private databases based on biometric identifiers pose?
+> Biometrics, particularly contactless biometrics, pose particular issues in facilitating digital identities.  What issues and opportunities do public and/or private databases based on biometric identifiers raise?  Join a DHS/ODNI Analyst Exchange Program team from FBI, DHS, FEMA, TSA and ICE for this timely and important discussion! 
 
 ## 2:00  - 3:30    Digital Identity Working Sessions    
 * Room A  Topic TBA
