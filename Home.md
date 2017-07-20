@@ -9,6 +9,8 @@ Welcome to the Digital Identity Sessions wiki!
 
 ## Proposed and Potential Working Session Topics 
 
+* Topic Page for [Black Mirror "Nosedive" Discussion Session](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Black-Mirror-Screening-and-Discussion-of-Nosedive-Episode)
+
 * Topic Page for [Biometric Contactless Authentication](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Biometric-Contactless-Authentication)
 * Topic Page for [Managing Individual Public Digital Reputation](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Managing-Individual-Public-Digital-Reputation)
 
