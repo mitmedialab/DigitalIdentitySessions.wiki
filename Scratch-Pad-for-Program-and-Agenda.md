@@ -1,10 +1,11 @@
 # DRAFT PROGRAM
 #### Digital Identity Working Session
-**Space Limited:  [Digital-Identity-Sessions.EventBrite.com](https://digital-identity-sessions.eventbrite.com)**
 
 **MIT Media Lab**
-20 Ames Street, Cambridge MA 02139
-July 24, 2017 
+20 Ames Street, Cambridge MA 02139    
+July 24, 2017     
+
+**Space Limited:  [Digital-Identity-Sessions.EventBrite.com](https://digital-identity-sessions.eventbrite.com)**
 
 # DRAFT AGENDA
 
