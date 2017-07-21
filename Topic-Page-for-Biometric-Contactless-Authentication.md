@@ -1,6 +1,6 @@
-Biometrics, particularly contactless biometrics, pose particular issues in facilitating digital identities. What issues and opportunities do public and/or private databases based on biometric identifiers pose?
+Tech companies have been making progress in contactless biometrics for entities that require quick digital identification. Because of the burden of collection, it will be a while before law enforcement agencies (LEAs) can build a database of biometric information.  How can LEAs can go about collecting this new brand of PII without encroaching on civil liberties or compromising intellectual property.   How technically mature are these solutions?  What benefits do they provide to the public?  What are the downsides?  What are the issues in private sector use of government provided biometric databases, and conversely?
 
-This topic will be addressed both in one of the Small Group Working Session and a special Roundtable Panel Discussion during the lunch period.
+This topic will be addressed both in one or more of the Small Group Working Session and a special Roundtable Panel Discussion during the lunch period.
 
 ## Relevant Context and Readings
 
