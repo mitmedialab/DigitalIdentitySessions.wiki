@@ -48,7 +48,7 @@ The lunch period is intended for informal conversation and will provide opportun
 
 ### 1:00 - 2:00 Roundtable Discussion: [Contactless Biometrics Issues & Opportunities](https://github.com/mitmedialab/DigitalIdentitySessions/wiki/Topic-Page-for-Biometric-Contactless-Authentication)
 * Room B
-* Brian Ulicny and Dazza Greenwood will convene this roundtable discussion and facilitate fact finding and issues spotting with a panel of invited public sector and other invited practitioners, technologists and thought leaders
+* Brian Ulicny and Kristofer Mondlane will convene this roundtable discussion and facilitate fact finding and issues spotting with a panel of invited public sector and other invited practitioners, technologists and thought leaders
 
 > Tech companies have been making progress in contactless biometrics for entities that require quick digital identification. Because of the burden of collection, it will be awhile before law enforcement agencies (LEAs) can build a database of biometric information.  How can LEAs can go about collecting this new brand of PII without encroaching on civil liberties or compromising intellectual property.   How technically mature are these solutions?  What benefits do they provide to the public?  What are the downsides?  What are the issues in private sector use of government provided biometric databases, and conversely?Join a DHS/ODNI Analyst Exchange Program team from FBI, DHS, FEMA, TSA and ICE for this timely and important discussion. 
 
