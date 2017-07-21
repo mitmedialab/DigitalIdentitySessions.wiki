@@ -1,7 +1,7 @@
 **DRAFT PROGRAM**
 # Digital Identity Working Session
 
-**MIT Media Lab**
+**MIT Media Lab**     
 20 Ames Street, Cambridge MA 02139    
 July 24, 2017     
 
