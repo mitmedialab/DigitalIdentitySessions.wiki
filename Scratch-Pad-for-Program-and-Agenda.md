@@ -1,6 +1,8 @@
 **DRAFT PROGRAM**
 # Digital Identity Working Session
 
+Live Slides: [https://docs.google.com/presentation/d/e/2PACX-1vQDeqHLoppnt7O0DXXosrJPX13NEosGoC6uyG-LfOKvwhxJzx3sMa4N-Wb4X_pem4nMEB9_9stKskWh/pub?start=false&loop=false&delayms=3000](https://docs.google.com/presentation/d/e/2PACX-1vQDeqHLoppnt7O0DXXosrJPX13NEosGoC6uyG-LfOKvwhxJzx3sMa4N-Wb4X_pem4nMEB9_9stKskWh/pub?start=false&loop=false&delayms=3000) 
+
 **MIT Media Lab**     
 20 Ames Street, Cambridge MA 02139    
 July 24, 2017     
